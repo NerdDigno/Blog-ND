@@ -121,6 +121,49 @@ body {
     width: 80%;
 }
 
+/* Submenu */
+.has-submenu {
+    position: relative;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    background: rgba(10, 10, 10, 0.98);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    list-style: none;
+    padding: 8px 0;
+    z-index: 1001;
+}
+
+/* Links do submenu */
+.submenu li a {
+    display: block;
+    padding: 10px 16px;
+    margin: 4px 8px;
+    color: #e0e0e0;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    /* Tamanho da letra */
+}
+
+/* Hover do submenu */
+.submenu li a:hover {
+    color: #00d4ff;
+    background: rgba(0, 212, 255, 0.1);
+}
+
+/* Exibir submenu */
+.has-submenu:hover .submenu {
+    display: block;
+}
+
 
 .mobile-menu-btn {
     display: none;
@@ -133,84 +176,90 @@ body {
 
 /* AdSense Banner Top */
 .adsbygoogle {
-  display: block;
-  width: 100%;
+    display: block;
+    width: 100%;
 }
 
 .ad-banner-top .adsbygoogle {
-  height: 90px;  /* Horizontal leaderboard */
+    height: 90px;
+    /* Horizontal leaderboard */
 }
 
 .ad-widget .adsbygoogle {
-  height: 250px; /* Quadrado 300x250 */
+    height: 250px;
+    /* Quadrado 300x250 */
 }
 
 .ad-placeholder.vertical {
-  max-width: 160px;
-  width: 100%;
-  height: 600px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin: 0 auto;
+    max-width: 160px;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
 }
 
 .ad-placeholder.vertical .adsbygoogle {
-  display: block;
-  width: 100%;
-  height: 600px;
-  
+    display: block;
+    width: 100%;
+    height: 600px;
+
 }
 
 .ad-placeholder.square {
-  width: 300px;
-  height: 250px;
-  margin: 10px auto;
+    width: 300px;
+    height: 250px;
+    margin: 10px auto;
 }
 
 @media (max-width: 768px) {
-  .ad-placeholder.square {
-    width: 100%;
-    height: auto;
-    min-height: 250px;
-  }
+    .ad-placeholder.square {
+        width: 100%;
+        height: auto;
+        min-height: 250px;
+    }
 }
 
 
 /* Ajuste responsivo para mobile */
 @media (max-width: 768px) {
-  .ad-placeholder {
-    width: 100%;       /* Ocupa toda a largura disponível */
-    height: auto;      /* Altura automática para manter proporção */
-    min-height: 250px; /* Altura mínima para quadrado */
-  }
+    .ad-placeholder {
+        width: 100%;
+        /* Ocupa toda a largura disponível */
+        height: auto;
+        /* Altura automática para manter proporção */
+        min-height: 250px;
+        /* Altura mínima para quadrado */
+    }
 }
 
-  .ad-placeholder.horizontal {
-  width: 728px;
-  height: 90px;
-  margin: 10px auto;
-}
-
-@media (max-width: 768px) {
-  .ad-placeholder.horizontal {
-    width: 100%;
-    height: auto;
-    min-height: 90px;
-  }
-}
-  .ad-placeholder.vertical {
-  width: 160px;
-  height: 600px;
-  margin: 10px auto;
+.ad-placeholder.horizontal {
+    width: 728px;
+    height: 90px;
+    margin: 10px auto;
 }
 
 @media (max-width: 768px) {
-  .ad-placeholder.vertical {
-    width: 100%;
-    height: auto;
-    min-height: 300px;
-  }
+    .ad-placeholder.horizontal {
+        width: 100%;
+        height: auto;
+        min-height: 90px;
+    }
+}
+
+.ad-placeholder.vertical {
+    width: 160px;
+    height: 600px;
+    margin: 10px auto;
+}
+
+@media (max-width: 768px) {
+    .ad-placeholder.vertical {
+        width: 100%;
+        height: auto;
+        min-height: 300px;
+    }
 }
 
 
@@ -868,6 +917,67 @@ body {
 
     .mobile-menu-btn {
         display: block;
+    }
+
+    /* Submenu no mobile */
+
+    .has-submenu:hover .submenu {
+        display: none;
+    }
+
+    .submenu {
+        display: none;
+        position: static;
+        width: 100%;
+        min-width: 100%;
+        background: rgba(255, 255, 255, 0.03);
+        border: none;
+        border-radius: 10px;
+        padding: 5px 0;
+    }
+
+    .has-submenu.open .submenu {
+        display: block;
+    }
+
+    .submenu li a {
+        padding: 12px 25px;
+        margin: 3px 8px;
+        font-size: 14px;
+    }
+
+    .submenu-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .submenu-header .nav-link {
+        flex: 1;
+    }
+
+    .submenu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        background: none;
+        border: none;
+        color: #e0e0e0;
+        font-size: 1rem;
+        font-weight: 500;
+        padding: 1rem;
+        cursor: pointer;
+        text-align: left;
+    }
+
+    .submenu-arrow {
+        font-size: 14px;
+        transition: transform 0.3s ease;
+    }
+
+    .has-submenu.open .submenu-arrow {
+        transform: rotate(180deg);
     }
 
     .hero-title {

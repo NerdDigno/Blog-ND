@@ -32,12 +32,73 @@
                 <nav class="nav">
                     <ul class="nav-list">
                         <li><a href="index.html" class="nav-link">Início</a></li>
-                        <li><a href="animes.html" class="nav-link">Animes</a></li>
-                        <li><a href="games.html" class="nav-link">Games</a></li>
-                        <li><a href="filmes.html" class="nav-link">Filmes</a></li>
-                        <li><a href="series.html" class="nav-link">Séries</a></li>
-                        <li><a href="mangas.html" class="nav-link">Mangas</a></li>
-                        <li><a href="produtos.html" class="nav-link active">Produtos</a></li>
+
+                        <li class="has-submenu">
+                            <a href="animes.html" class="nav-link">Animes</a>
+                            <ul class="submenu">
+                                <li><a href="naruto.html">Naruto Clássico</a></li>
+                                <li><a href="naruto.html">Naruto Shippuden</a></li>
+                                <li><a href="naruto.html">One Piece</a></li>
+
+                            </ul>
+                        </li>
+
+                        <li class="has-submenu">
+                            <div class="submenu-header">
+                                <button class="submenu-toggle" type="button" aria-label="Abrir submenu">
+                                    <span>Games</span>
+                                    <span class="submenu-arrow">▼</span>
+                                </button>
+                            </div>
+
+                            <ul class="submenu">
+                                <li><a href="games-acao.html">Ação</a></li>
+                                <li><a href="games-rpg.html">RPG</a></li>
+                                <li><a href="games-terror.html">Terror</a></li>
+                                <li><a href="games-aventura.html">Aventura</a></li>
+                            </ul>
+                        </li>
+
+
+
+                        <li class="has-submenu">
+                            <a href="filmes.html" class="nav-link">Filmes</a>
+                            <ul class="submenu">
+                                <li><a href="naruto.html">Naruto Clássico</a></li>
+                                <li><a href="naruto.html">Naruto Shippuden</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="has-submenu">
+                            <div class="submenu-header">
+                                <a href="series.html" class="nav-link">Séries</a>
+                                <button class="submenu-toggle" type="button" aria-label="Abrir submenu">
+                                    ▼
+                                </button>
+                            </div>
+
+                            <ul class="submenu">
+                                <li><a href="series-ficcao-cientifica.html">Ficção científica</a></li>
+                                <li><a href="series-misterio.html">Mistério</a></li>
+                                <li><a href="series-terror.html">Terror</a></li>
+                                <li><a href="series-drama.html">Drama</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-submenu">
+                            <a href="mangas.html" class="nav-link">Mangás</a>
+                            <ul class="submenu">
+                                <li><a href="naruto.html">Naruto Clássico</a></li>
+                                <li><a href="naruto.html">Naruto Shippuden</a></li>
+                                <li><a href="naruto.html">One Piece</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-submenu">
+                            <a href="nossa-loja.html" class="nav-link">Nossa Loja</a>
+                            <ul class="submenu">
+                                <li><a href="naruto.html">Livros</a></li>
+                                <li><a href="naruto.html">Action Figures</a></li>
+                            </ul>
+                        </li>
                     </ul>
                 </nav>
 
@@ -248,6 +309,15 @@
     </footer>
 
     <script>
+
+        document.querySelectorAll('.submenu-toggle').forEach(button => {
+            button.addEventListener('click', () => {
+                const menu = button.closest('.has-submenu');
+                menu.classList.toggle('open');
+            });
+        });
+
+
         // Mobile menu toggle
         const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
         const nav = document.querySelector('.nav');
