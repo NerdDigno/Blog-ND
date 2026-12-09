@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ================= SEO BÁSICO ================= -->
+    <title>Nerd Digno - Portal de Cultura Nerd</title>
+    <meta name="description"
+        content="Portal de cultura nerd com as últimas notícias sobre animes, games, filmes, séries, mangás e produtos geek.">
+    <meta name="keywords" content="anime, games, filmes, séries, nerd, geek, cultura pop, manga, jogos">
+    <meta name="author" content="Nerd Digno">
+    <link rel="canonical" href="https://SEUDOMINIO.com.br/">
+
+    <!-- ================= OPEN GRAPH (compartilhamento) ================= -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nerd Digno">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Nerd Digno - Portal de Cultura Nerd">
+    <meta property="og:description"
+        content="Últimas notícias sobre animes, games, filmes, séries, mangás e produtos geek.">
+    <meta property="og:url" content="https://SEUDOMINIO.com.br/">
+    <meta property="og:image" content="https://SEUDOMINIO.com.br/imagens/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- ================= TWITTER / X ================= -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nerd Digno - Portal de Cultura Nerd">
+    <meta name="twitter:description"
+        content="Últimas notícias sobre animes, games, filmes, séries, mangás e produtos geek.">
+    <meta name="twitter:image" content="https://SEUDOMINIO.com.br/imagens/og-image.jpg">
+
+    <!-- ================= ÍCONES ================= -->
+    <link rel="icon" type="image/png" href="imagens/favicon.png">
+    <link rel="apple-touch-icon" href="imagens/apple-touch-icon.png">
+
+    <!-- ================= FONTES ================= -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- ================= ESTILOS ================= -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- ================= ADSENSE ================= -->
+    <!-- Este script é OBRIGATÓRIO uma única vez por página.
+         Ele estava faltando nas páginas de artigo. -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7712491125096856"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html" aria-label="Nerd Digno - página inicial">
+                        <h1>Nerd Digno</h1>
+                        <span class="tagline">Portal de Cultura Nerd</span>
+                    </a>
+                </div>
+
+                <nav class="nav" id="menu-principal" aria-label="Navegação principal">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link active" aria-current="page">Início</a></li>
+
+                        <li class="has-submenu">
+                            <a href="animes.html" class="nav-link">Animes <i class="fas fa-chevron-down"
+                                    aria-hidden="true"></i></a>
+                            <ul class="submenu">
+                                <li><a href="one_piece.html">One Piece</a></li>
+                                <li><a href="naruto_classico.html">Naruto Clássico</a></li>
+                                <li><a href="naruto_shippuden.html">Naruto Shippuden</a></li>
+                                <li><a href="Solo_Leveling.html">Solo Leveling</a></li>
+                                <li><a href="demonslayer.html">Demon Slayer</a></li>
+                                <li><a href="attack-on-titan.html">Attack on Titan</a></li>
+                                <li><a href="sugestoes.html">Sugestões</a></li>
+
+                            </ul>
+                        </li>
+
+                        <li><a href="games.html" class="nav-link">Games</a></li>
+                        <li><a href="filmes.html" class="nav-link">Filmes</a></li>
+                        <li><a href="series.html" class="nav-link">Séries</a></li>
+
+                        <li class="has-submenu">
+                            <a href="mangas.html" class="nav-link">Mangas <i class="fas fa-chevron-down"
+                                    aria-hidden="true"></i></a>
+                            <ul class="submenu">
+                                <li><a href="mangas.html#cursos">Cursos</a></li>
+                                <li><a href="mangas.html#livros">Livros e Mangás</a></li>
+                                <li><a href="mangas.html#setup">Setup Gamer</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="has-submenu">
+                            <a href="produtos.html" class="nav-link">Loja <i class="fas fa-chevron-down"
+                                    aria-hidden="true"></i></a>
+                            <ul class="submenu">
+                                <li><a href="produtos.html#cursos">Cursos</a></li>
+                                <li><a href="produtos.html#livros">Livros e Mangás</a></li>
+                                <li><a href="produtos.html#setup">Setup Gamer</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <form class="search-box" role="search" action="busca.html" method="get">
+                        <label for="busca" class="sr-only">Buscar no site</label>
+                        <input type="search" id="busca" name="q" class="search-input" placeholder="Buscar...">
+                        <button type="submit" class="icon-btn" aria-label="Buscar"><i class="fas fa-search"
+                                aria-hidden="true"></i></button>
+                    </form>
+
+                    <button class="icon-btn theme-toggle" type="button" aria-label="Ativar tema claro">☀️</button>
+
+                    <button class="icon-btn mobile-menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false"
+                        aria-controls="menu-principal">☰</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= ANÚNCIO TOPO =================
+         IMPORTANTE: este é um bloco de anúncio EXCLUSIVO desta posição.
+         No painel do AdSense crie um bloco novo e troque o data-ad-slot abaixo.
+         Antes, este slot (6317925864) era reutilizado em duas posições da
+         mesma página, o que é contra as políticas do AdSense. -->
+    <div class="ad-banner-top">
+        <div class="container">
+            <span class="ad-label">Publicidade</span>
+            <div class="ad-slot ad-slot--leaderboard">
+                <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7712491125096856"
+                    data-ad-slot="6317925864" data-ad-format="auto" data-full-width-responsive="true"></ins>
+                <script>
+                    (adsbygoogle = window.adsbygoogle || []).push({});
+                </script>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h2 class="hero-title">Bem-vindo ao Universo Nerd</h2>
+            <p class="hero-subtitle">Descubra as últimas novidades sobre animes, games, filmes e muito mais.</p>
+        </div>
+    </section>
+
+    <div class="main-wrapper">
+        <!-- ================= CONTEÚDO PRINCIPAL ================= -->
+        <main class="main-content" id="conteudo">
+
+            <!-- ---------- ANIMES ---------- -->
+            <section class="content-section" id="animes">
+                <div class="section-header">
+                    <h2 class="section-title anime-title">Animes</h2>
+                    <a href="animes.html" class="see-all-btn">Ver todos</a>
+                </div>
+
+                <div class="content-grid">
+                    <article class="content-card anime-card reveal">
+                        <a href="posts_animes/attack-on-titan-o-Final-foi-mal-nterpretado.html" class="card-image"
+                            aria-label="Ler: Attack on Titan - O Final Foi Mal Interpretado?">
+                            <img src="imagens/animes/post-attack-on-titan/capa2.png"
+                                alt="Eren Yeager diante do Titã Colossal" width="600" height="338" loading="lazy"
+                                decoding="async">
+                            <span class="card-category">Anime</span>
+                        </a>
+                        <div class="card-content">
+                            <h3 class="card-title">
+                                <a href="posts_animes/attack-on-titan-o-Final-foi-mal-nterpretado.html">Attack on Titan:
+                                    O Final Foi Mal Interpretado?</a>
+                            </h3>
+                            <p class="card-excerpt">O final de Shingeki no Kyojin dividiu o mundo. Mas será que os fãs
+                                realmente entenderam o verdadeiro plano de Eren Yeager?</p>
+                            <a href="posts_animes/attack-on-titan-o-Final-foi-mal-nterpretado.html"
+                                class="read-more-btn">Ver mais</a>
+                        </div>
+                    </article>
+
+                    <article class="content-card anime-card reveal">
+                        <a href="posts_animes/naruto-classico-exame-chunin-ranking-dos-10-ninjas-mais-poderosos.html"
+                            class="card-image" aria-label="Ler: Naruto - Ranking dos 10 Ninjas Mais Poderosos">
+                            <img src="imagens/animes/ranking-exame-chunin/capa-exame-chunin.jpg"
+                                alt="Personagens do Exame Chunin de Naruto Clássico" width="600" height="338"
+                                loading="lazy" decoding="async">
+                            <span class="card-category">Anime</span>
+                        </a>
+                        <div class="card-content">
+                            <h3 class="card-title">
+                                <a
+                                    href="posts_animes/naruto-classico-exame-chunin-ranking-dos-10-ninjas-mais-poderosos.html">Naruto:
+                                    Ranking dos 10 Ninjas Mais Poderosos do Exame Chunin</a>
+                            </h3>
+                            <p class="card-excerpt">Descubra quem era o mais forte entre Gaara, Rock Lee, Sasuke,
+                                Naruto, Neji e outros participantes do Exame Chunin.</p>
+                            <a href="posts_animes/naruto-classico-exame-chunin-ranking-dos-10-ninjas-mais-poderosos.html"
+                                class="read-more-btn">Ver mais</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ---------- GAMES ---------- -->
+            <section class="content-section" id="games">
+                <div class="section-header">
+                    <h2 class="section-title games-title">Games</h2>
+                    <a href="games.html" class="see-all-btn">Ver todos</a>
+                </div>
+
+                <div class="content-grid">
+                    <article class="content-card games-card reveal">
+                        <a href="posts_games/gta6.html" class="card-image" aria-label="Ler: GTA 6 - tudo o que sabemos">
+                            <img src="imagens/games/post-gta6/img-gta6.png" alt="Arte promocional de GTA 6" width="600"
+                                height="338" loading="lazy" decoding="async">
+                            <span class="card-category">Game</span>
+                        </a>
+                        <div class="card-content">
+                            <h3 class="card-title">
+                                <a href="posts_games/gta6.html">GTA 6: Tudo o que sabemos até agora</a>
+                            </h3>
+                            <p class="card-excerpt">Reunimos todas as informações confirmadas sobre o próximo título da
+                                franquia Grand Theft Auto.</p>
+                            <a href="posts_games/gta6.html" class="read-more-btn">Ver mais</a>
+                        </div>
+                    </article>
+
+                    <article class="content-card games-card reveal">
+                        <a href="posts_games/melhores-jogos-de-anime-no-roblox.html" class="card-image"
+                            aria-label="Ler: Melhores jogos de anime no Roblox">
+                            <img src="imagens/games/melhores-jogos-de-anime-no-roblox/roblox-capa.png"
+                                alt="Personagens de jogos de anime no Roblox" width="600" height="338" loading="lazy"
+                                decoding="async">
+                            <span class="card-category">Game</span>
+                        </a>
+                        <div class="card-content">
+                            <h3 class="card-title">
+                                <a href="posts_games/melhores-jogos-de-anime-no-roblox.html">Melhores Jogos de Anime no
+                                    Roblox em 2026</a>
+                            </h3>
+                            <p class="card-excerpt">Confira alguns dos melhores jogos de anime disponíveis no Roblox em
+                                2026.</p>
+                            <a href="posts_games/melhores-jogos-de-anime-no-roblox.html" class="read-more-btn">Ver
+                                mais</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ---------- FILMES ---------- -->
+            <section class="content-section" id="filmes">
+                <div class="section-header">
+                    <h2 class="section-title movies-title">Filmes</h2>
+                    <a href="filmes.html" class="see-all-btn">Ver todos</a>
+                </div>
+
+                <div class="content-grid">
+                    <article class="content-card movies-card reveal">
+                        <a href="posts_filmes/michael-jackson-filme-polemico.html" class="card-image"
+                            aria-label="Ler: Michael (2026) e a polêmica do filme">
+                            <img src="imagens/filmes/michael/michael-capa.jpg"
+                                alt="Michael Jackson em estúdio na década de 1980" width="600" height="338"
+                                loading="lazy" decoding="async">
+                            <span class="card-category">Filme</span>
+                        </a>
+                        <div class="card-content">
+                            <!-- CORRIGIDO: antes o <h3> fechava depois do <p> e do <a>,
+                                 o que quebrava o card e o SEO do título. -->
+                            <h3 class="card-title">
+                                <a href="posts_filmes/michael-jackson-filme-polemico.html">Michael (2026): Por Que o
+                                    Filme de Michael Jackson Está Gerando Tanta Polêmica?</a>
+                            </h3>
+                            <p class="card-excerpt">Quando a família participa diretamente da produção, surge a dúvida:
+                                estamos vendo uma biografia ou uma versão oficial da história?</p>
+                            <a href="posts_filmes/michael-jackson-filme-polemico.html" class="read-more-btn">Ver
+                                mais</a>
+                        </div>
+                    </article>
+
+                    <article class="content-card movies-card reveal">
+                        <a href="posts_filmes/vingadores-doomsday-trailer-explicado-tudo-que-aparece-na-previa.html"
+                            class="card-image" aria-label="Ler: Vingadores Doomsday - trailer explicado">
+                            <img src="imagens/filmes/avengers_doomsday/avenders_doomsday_poster_capa.jpeg"
+                                alt="Pôster de Vingadores: Doomsday" width="600" height="338" loading="lazy"
+                                decoding="async">
+                            <span class="card-category">Filme</span>
+                        </a>
+                        <div class="card-content">
+                            <h3 class="card-title">
+                                <a
+                                    href="posts_filmes/vingadores-doomsday-trailer-explicado-tudo-que-aparece-na-previa.html">Vingadores:
+                                    Doomsday - Trailer Explicado</a>
+                            </h3>
+                            <p class="card-excerpt">Avengers: Doomsday prepara o maior encontro de personagens do
+                                Universo Cinematográfico da Marvel.</p>
+                            <a href="posts_filmes/vingadores-doomsday-trailer-explicado-tudo-que-aparece-na-previa.html"
+                                class="read-more-btn">Ver mais</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ---------- SÉRIES ---------- -->
+            <section class="content-section" id="series">
+                <div class="section-header">
+                    <h2 class="section-title series-title">Séries</h2>
+                    <a href="series.html" class="see-all-btn">Ver todos</a>
+                </div>
+
+                <div class="content-grid">
+                    <article class="content-card series-card reveal">
+                        <!-- CORRIGIDO: o link apontava para posts_series/from.html,
+                             que não é a página deste post. -->
+                        <a href="posts_series/serie-origem-from-teorias.html" class="card-image"
+                            aria-label="Ler: From - teorias sobre a série">
+                            <img src="imagens/series/from/from-capa.png" alt="Cena da série From" width="600"
+                                height="338" loading="lazy" decoding="async">
+                            <span class="card-category">Série</span>
+                        </a>
+                        <div class="card-content">
+                            <h3 class="card-title">
+                                <a href="posts_series/serie-origem-from-teorias.html">From: as teorias sobre a
+                                    ilha</a>
+                            </h3>
+                            <p class="card-excerpt">A série que conquistou o público com sua narrativa complexa e seus
+                                mistérios ainda não explicados.</p>
+                            <a href="posts_series/serie-origem-from-teorias.html" class="read-more-btn">Ver mais</a>
+                        </div>
+                    </article>
+
+                    <article class="content-card series-card reveal">
+                        <a href="posts_series/lost-misterios-da-ilha-explicados.html" class="card-image"
+                            aria-label="Ler: Lost - mistérios da ilha explicados">
+                            <img src="imagens/series/lost/lost-capa.png" alt="Cena da série Lost" width="600"
+                                height="338" loading="lazy" decoding="async">
+                            <span class="card-category">Série</span>
+                        </a>
+                        <div class="card-content">
+                            <h3 class="card-title">
+                                <a href="posts_series/lost-misterios-da-ilha-explicados.html">Lost: os mistérios da ilha
+                                    explicados</a>
+                            </h3>
+                            <p class="card-excerpt">A série que revolucionou a televisão com sua narrativa complexa e
+                                seus mistérios inexplorados.</p>
+                            <a href="posts_series/lost-misterios-da-ilha-explicados.html" class="read-more-btn">Ver
+                                mais</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ---------- MANGÁS ---------- -->
+            <!-- CORRIGIDO: antes esta seção repetia id="animes" e envolvia o
+                 cabeçalho inteiro num link. Agora tem id próprio. -->
+            <section class="content-section" id="mangas">
+                <div class="section-header">
+                    <h2 class="section-title mangas-title">Mangás</h2>
+                    <a href="mangas.html" class="see-all-btn">Ver todos</a>
+                </div>
+
+                <div class="content-grid">
+                    <article class="content-card mangas-card reveal">
+                        <a href="posts_mangas/top5-mangas.html" class="card-image"
+                            aria-label="Ler: Top 5 mangás de 2025 que ainda não viraram anime">
+                            <img src="imagens/mangas/post-top5-mangas/manga_capa.png"
+                                alt="Ilustração de capa do Top 5 mangás" width="600" height="338" loading="lazy"
+                                decoding="async">
+                            <span class="card-category">Mangá</span>
+                        </a>
+                        <div class="card-content">
+                            <h3 class="card-title">
+                                <a href="posts_mangas/top5-mangas.html">Top 5 Mangás de 2025 Que Ainda Não Viraram
+                                    Anime</a>
+                            </h3>
+                            <p class="card-excerpt">Esqueça as adaptações! Esses mangás estão dominando com histórias
+                                únicas, arte impressionante e fandom ativo.</p>
+                            <a href="posts_mangas/top5-mangas.html" class="read-more-btn">Ver mais</a>
+                        </div>
+                    </article>
+
+                    <article class="content-card mangas-card reveal">
+                        <a href="posts_mangas/Kagurabachi.html" class="card-image"
+                            aria-label="Ler: Kagurabachi, o mangá que virou fenômeno">
+                            <img src="imagens/mangas/post-Kagurabachi/kagurabachi-capa.jpg"
+                                alt="Capa do mangá Kagurabachi" width="600" height="338" loading="lazy"
+                                decoding="async">
+                            <span class="card-category">Mangá</span>
+                        </a>
+                        <div class="card-content">
+                            <h3 class="card-title">
+                                <a href="posts_mangas/Kagurabachi.html">Kagurabachi em 2025: O Mangá Que Virou Fenômeno
+                                    Mundial</a>
+                            </h3>
+                            <p class="card-excerpt">Conheça a trajetória meteórica, prêmios e curiosidades do título
+                                que conquistou fãs no Japão e no mundo inteiro.</p>
+                            <a href="posts_mangas/Kagurabachi.html" class="read-more-btn">Ver mais</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ---------- PRODUTOS ---------- -->
+            <section class="content-section products-section" id="produtos">
+                <div class="section-header">
+                    <h2 class="section-title products-title">Produtos</h2>
+                    <a href="produtos.html" class="see-all-btn">Ver todos</a>
+                </div>
+
+                <div class="products-grid">
+                    <article class="product-card reveal">
+                        <div class="product-image">
+                            <img src="imagens/produtos/ProdutoArteTerapia.jpg"
+                                alt="Curso Arteterapia Anime - material do curso" width="600" height="375"
+                                loading="lazy" decoding="async">
+                            <span class="product-badge">Curso</span>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">ARTETERAPIA ANIME</h3>
+                            <p class="product-description">Transforme seus momentos de estresse em uma jornada criativa
+                                através da arteterapia com temática anime.</p>
+                            <a href="https://go.hotmart.com/I100887054Q" class="product-btn" target="_blank"
+                                rel="noopener sponsored">Eu quero!</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal">
+                        <div class="product-image">
+                            <img src="imagens/produtos/Produtomine.jpg" alt="Curso de Minecraft - material do curso"
+                                width="600" height="375" loading="lazy" decoding="async">
+                            <span class="product-badge">Curso</span>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">MINECRAFT: CURSO DE YOUTUBE</h3>
+                            <p class="product-description">Aprenda Minecraft do zero, desde os primeiros blocos até
+                                derrotar o Dragão do Fim!</p>
+                            <a href="https://go.hotmart.com/E100916901Y" class="product-btn" target="_blank"
+                                rel="noopener sponsored">Eu quero!</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card reveal">
+                        <div class="product-image">
+                            <img src="imagens/produtos/ProdutoMontagemPC.png"
+                                alt="Curso de montagem de PC Gamer - material do curso" width="600" height="375"
+                                loading="lazy" decoding="async">
+                            <span class="product-badge">Curso</span>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Aprenda a Montar um PC Gamer</h3>
+                            <p class="product-description">Descubra como montar uma máquina equilibrada e de alto
+                                desempenho, sem gastar à toa.</p>
+                            <a href="https://go.hotmart.com/Y100917307M" class="product-btn" target="_blank"
+                                rel="noopener sponsored">Eu quero!</a>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="affiliate-note">Este conteúdo pode conter links de afiliado. Isso não muda o preço para
+                    você.</p>
+            </section>
+
+            <!-- ---------- ANÚNCIO ENTRE SEÇÕES ----------
+                 Slot próprio para esta posição: crie um bloco novo no painel
+                 e substitua o data-ad-slot abaixo. -->
+            <div class="ad-banner-inline">
+                <span class="ad-label">Publicidade</span>
+                <div class="ad-slot ad-slot--leaderboard">
+                    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7712491125096856"
+                        data-ad-slot="SEU_SLOT_AQUI_2" data-ad-format="auto" data-full-width-responsive="true"></ins>
+                    <script>
+                        (adsbygoogle = window.adsbygoogle || []).push({});
+                    </script>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- ================= SIDEBAR ================= -->
+        <aside class="sidebar" aria-label="Conteúdo complementar">
+            <div class="sidebar-content">
+
+                <!-- Categorias -->
+                <div class="widget">
+                    <h3 class="widget-title">Categorias</h3>
+                    <ul class="widget-categories">
+                        <li><a href="animes.html">Animes <span class="count">2</span></a></li>
+                        <li><a href="games.html">Games <span class="count">2</span></a></li>
+                        <li><a href="filmes.html">Filmes <span class="count">2</span></a></li>
+                        <li><a href="series.html">Séries <span class="count">2</span></a></li>
+                        <li><a href="mangas.html">Mangás <span class="count">2</span></a></li>
+                        <li><a href="produtos.html">Produtos <span class="count">3</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Anúncio quadrado (slot próprio) -->
+                <div class="widget ad-widget">
+                    <span class="ad-label">Publicidade</span>
+                    <div class="ad-slot ad-slot--rectangle">
+                        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7712491125096856"
+                            data-ad-slot="1695916895" data-ad-format="auto" data-full-width-responsive="true"></ins>
+                        <script>
+                            (adsbygoogle = window.adsbygoogle || []).push({});
+                        </script>
+                    </div>
+                </div>
+
+                <!-- Mais populares -->
+                <div class="widget">
+                    <h3 class="widget-title">Mais Populares</h3>
+                    <div class="popular-posts">
+                        <a href="posts_filmes/4-fantastico.html" class="popular-post">
+                            <img src="imagens/popular post/img-index/4fantastico-galeria2 - Copia.jpg"
+                                alt="Quarteto Fantástico" width="136" height="100" loading="lazy" decoding="async">
+                            <span>O Filme Que Pode Mudar o MCU Para Sempre</span>
+                        </a>
+                        <a href="posts_filmes/blade.html" class="popular-post">
+                            <img src="imagens/popular post/img-index/blade-capa.jpg" alt="Blade" width="136"
+                                height="100" loading="lazy" decoding="async">
+                            <span>O caçador de vampiros mais letal do MCU</span>
+                        </a>
+                        <a href="posts_animes/attack-on-titan-o-Final-foi-mal-nterpretado.html" class="popular-post">
+                            <img src="imagens/animes/post-attack-on-titan/capa2.png" alt="Attack on Titan" width="136"
+                                height="100" loading="lazy" decoding="async">
+                            <span>O Final de Attack on Titan Foi Mal Interpretado?</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="widget">
+                    <h3 class="widget-title">Receba as novidades</h3>
+                    <p class="widget-text">Um resumo do que rolou no mundo nerd, sem spam.</p>
+                    <form class="newsletter-form" action="#" method="post">
+                        <label for="news-email" class="sr-only">Seu e-mail</label>
+                        <input type="email" id="news-email" name="email" class="newsletter-input"
+                            placeholder="seu@email.com" required>
+                        <button type="submit" class="newsletter-btn">Quero receber</button>
+                    </form>
+                </div>
+
+            </div>
+        </aside>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Nerd Digno</h3>
+                    <p class="footer-text">Seu portal de cultura nerd com as melhores notícias sobre animes, games,
+                        filmes e produtos geek.</p>
+                    <div class="social-share">
+                        <span class="share-label">Redes sociais:</span>
+                        <a href="https://www.instagram.com/nerddigno" class="share-btn instagram" target="_blank"
+                            rel="noopener" aria-label="Instagram do Nerd Digno">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@nerd.digno" class="share-btn tiktok" target="_blank"
+                            rel="noopener" aria-label="TikTok do Nerd Digno">
+                            <i class="fab fa-tiktok" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Categorias</h4>
+                    <ul class="footer-links">
+                        <li><a href="animes.html">Animes</a></li>
+                        <li><a href="games.html">Games</a></li>
+                        <li><a href="filmes.html">Filmes</a></li>
+                        <li><a href="series.html">Séries</a></li>
+                        <li><a href="mangas.html">Mangás</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Links úteis</h4>
+                    <ul class="footer-links">
+                        <li><a href="sobre-nos.html">Sobre nós</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+                        <li><a href="termos-de-uso.html">Termos de Uso</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Contato</h4>
+                    <p class="footer-text"><i class="fas fa-envelope" aria-hidden="true"></i> nerddigno48@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span data-ano-atual>2026</span> Nerd Digno. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
